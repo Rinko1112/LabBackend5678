@@ -1,0 +1,31 @@
+@model ServerGame106.Models.GameLevel
+<h2>Game Level: @Model.Title</h2>
+<p>@Model.Description</p>
+<a class="btn btn-primary mb-2" href="/Game/CreateQuestion?levelId=@Model.LevelId">Thêm câu hỏi</a>
+
+@if (Model.Questions != null && Model.Questions.Any())
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Content</th>
+                <th>Answer</th>
+            </tr>
+        </thead>
+        <tbody>
+@foreach (var q in Model.Questions)
+{
+            <tr>
+                <td>@q.QuestionId</td>
+                <td>@q.ContentQuestion</td>
+                <td>@q.Answer</td>
+            </tr>
+}
+        </tbody>
+    </table>
+}
+else
+{
+    <p>Chưa có câu hỏi.</p>
+}

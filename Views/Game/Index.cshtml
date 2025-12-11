@@ -1,0 +1,28 @@
+@model IEnumerable<ServerGame106.Models.GameLevel>
+<h2>Game Levels</h2>
+<a class="btn btn-primary mb-2" href="/Game/Create">Create New</a>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>LevelId</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.LevelId</td>
+            <td>@item.Title</td>
+            <td>@item.Description</td>
+            <td>
+                <a class="btn btn-sm btn-info" href="/Game/Details/@item.LevelId">Details</a>
+                <a class="btn btn-sm btn-warning" href="/Game/Edit/@item.LevelId">Edit</a>
+                <a class="btn btn-sm btn-danger" href="/Game/Delete/@item.LevelId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,30 @@
+@model ServerGame106.Models.Question
+<h2>Create Question</h2>
+<form method="post">
+    <input type="hidden" asp-for="LevelId" />
+    <div class="mb-3">
+        <label>Content Question</label>
+        <input class="form-control" asp-for="ContentQuestion" />
+    </div>
+    <div class="mb-3">
+        <label>Answer</label>
+        <input class="form-control" asp-for="Answer" />
+    </div>
+    <div class="mb-3">
+        <label>Option1</label>
+        <input class="form-control" asp-for="Option1" />
+    </div>
+    <div class="mb-3">
+        <label>Option2</label>
+        <input class="form-control" asp-for="Option2" />
+    </div>
+    <div class="mb-3">
+        <label>Option3</label>
+        <input class="form-control" asp-for="Option3" />
+    </div>
+    <div class="mb-3">
+        <label>Option4</label>
+        <input class="form-control" asp-for="Option4" />
+    </div>
+    <button class="btn btn-success">Save</button>
+</form>
